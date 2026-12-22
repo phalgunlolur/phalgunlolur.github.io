@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phalgunlolur.github.io/sitemap.xml
