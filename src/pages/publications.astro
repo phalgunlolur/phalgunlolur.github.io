@@ -1,4 +1,12 @@
 ---
 import Base from '../layouts/Base.astro';
+import { publications, profile } from '../data/content.js';
 ---
-<Base title="Publications"><section class="pagehead"><div class="eyebrow">Publications</div><h1>Research publications</h1><p class="lead">Peer-reviewed research and scholarly contributions across computational science, chemistry and emerging technologies.</p></section><div class="notice"><strong>Bibliography in preparation.</strong><p>Publication entries will be added with verified titles, author lists, publication dates and DOI links. This avoids incomplete or incorrectly attributed records.</p></div></Base>
+<Base title="Publications">
+  <div class="wrap">
+    <section class="page-intro"><div class="eyebrow">Publications</div><h1>Selected research and scholarly work.</h1><p class="lead">Recent work spans quantum chemistry, materials discovery, molecular simulation and the practical assessment of advanced computing technologies.</p><p>For the complete evolving publication record, see <a class="text-link" href={profile.scholar} target="_blank" rel="noopener noreferrer">Google Scholar ↗</a>.</p></section>
+    <section class="section"><div class="notice"><strong>Bibliographic review in progress.</strong><p class="small">The titles and venues below are drawn from my research record. DOI links, author lists and final publication details are being checked. Some 2026 entries were recorded as accepted or as preprints; their final publication status should be confirmed before formal citation.</p></div>
+      {publications.map((item) => <article class="list-item"><div class="tag">{item.year} · {item.type} · {item.venue}</div><h3>{item.title}</h3><p>{item.note}</p>{item.url && <a class="text-link" href={item.url} target="_blank" rel="noopener noreferrer">View public record ↗</a>}</article>)}
+    </section>
+  </div>
+</Base>

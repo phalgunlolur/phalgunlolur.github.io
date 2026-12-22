@@ -1,32 +1,32 @@
-# Phalgun Lolur | Personal website
+# Phalgun Lolur | Professional website
 
-Astro-based professional website deployed to GitHub Pages.
+Astro site for https://phalgunlolur.github.io
 
-## Deploy
+## Updating through the GitHub website
 
-1. Upload the contents of this folder to the root of `phalgunlolur/phalgunlolur.github.io` on the `main` branch, preserving `.github/workflows/deploy.yml`.
-2. In repository **Settings → Pages**, select **GitHub Actions**.
-3. Open the **Actions** tab and wait for **Deploy website** to finish.
-4. Visit https://phalgunlolur.github.io.
+1. Keep the existing `public/PL_Headshot.jpg` in your repository. It is not included in this package.
+2. Upload the contents of this package to the **repository root** on the `main` branch. Do not upload the ZIP as a single file.
+3. Replace existing files when prompted, preserving the folder paths.
+4. Ensure `.github/workflows/deploy.yml` exists. If GitHub's browser upload omits this hidden folder, retain your existing working deployment workflow.
+5. Commit changes to `main` and inspect the **Deploy website** workflow under Actions.
+6. Open https://phalgunlolur.github.io and hard-refresh the page.
 
-## Local development
+For browser-only maintenance, edit `src/data/content.js` to add publication links and engagements. The biography and sections are in `src/pages/`, and the stylesheet is `src/styles/global.css`.
 
-Requires Node.js 22 or later.
+## Local build (optional)
 
-```bash
+```sh
 npm install
-npm run dev
 npm run build
+npm run dev
 ```
 
-## Editing
+## Editorial checks before broad promotion
 
-Pages live in `src/pages/`; shared layout in `src/layouts/Base.astro`; design in `src/styles/global.css`.
+- Check final titles, authors, DOIs, publication dates and statuses for the 2026 research entries.
+- Add verified dates and source links for talks and media.
+- Review wording about current roles and public-facing project descriptions.
+- Add only photographs and client details cleared for public use.
+- Consider Google Search Console and Bing Webmaster Tools once content is final.
 
-## Before public launch
-
-- Review every biography and employment statement for accuracy.
-- Add verified publications and talks, including source links.
-- Add public professional profiles and an appropriate contact method.
-- Consider a personal photograph and a custom domain.
-- Register the live URL in Google Search Console and Bing Webmaster Tools.
+Internal promotion evidence and commercially sensitive proposal figures have deliberately not been published.

@@ -1,4 +1,12 @@
 ---
 import Base from '../layouts/Base.astro';
+import { engagements } from '../data/content.js';
 ---
-<Base title="Talks & Media"><section class="pagehead"><div class="eyebrow">Talks & media</div><h1>Sharing research and ideas.</h1><p class="lead">Invited talks, conference presentations, panel discussions and public interviews.</p></section><div class="notice"><strong>Engagement archive in preparation.</strong><p>Confirmed event names, dates, talk titles and public recordings will be added here. The archive will distinguish invited talks from other conference participation.</p></div></Base>
+<Base title="Talks and media">
+  <div class="wrap">
+    <section class="page-intro"><div class="eyebrow">Talks & media</div><h1>Research conversations beyond the laboratory.</h1><p class="lead">I contribute to conferences, panels, interviews and industry discussions on scientific computing, quantum technologies, materials and the future of R&D.</p></section>
+    <section class="section"><div class="notice"><strong>Selected engagements.</strong><p class="small">This is an initial archive rather than a complete calendar. Exact dates, event programmes and public links will be added as they are verified. Photographs from speaking engagements can be added here later.</p></div>
+      {engagements.map((item) => <article class="list-item"><div class="tag">{item.kind} · {item.context}</div><h3>{item.title}</h3><p class="small">{item.date}</p>{item.url && <a class="text-link" href={item.url} target="_blank" rel="noopener noreferrer">View engagement ↗</a>}</article>)}
+    </section>
+  </div>
+</Base>

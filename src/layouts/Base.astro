@@ -1,7 +1,42 @@
 ---
 import '../styles/global.css';
-const {title, description='Phalgun Lolur: scientific research, technology leadership and industrial innovation.'} = Astro.props;
-const links=[['/','Home'],['/about/','About'],['/research/','Research & Innovation'],['/publications/','Publications'],['/talks/','Talks & Media'],['/perspectives/','Perspectives']];
-const url=new URL(Astro.url.pathname,Astro.site);
+import { profile } from '../data/content.js';
+const { title = 'Scientific research and technology leadership', description = 'Phalgun Lolur connects scientific research, emerging technologies and industrial innovation to enterprise decisions.' } = Astro.props;
+const nav = [ ['/', 'Home'], ['/about/', 'About'], ['/research/', 'Research & innovation'], ['/publications/', 'Publications'], ['/talks/', 'Talks & media'], ['/perspectives/', 'Perspectives'] ];
+const canonical = new URL(Astro.url.pathname, Astro.site).toString();
 ---
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="description" content={description}/><link rel="canonical" href={url.toString()}/><meta property="og:title" content={`${title} | Phalgun Lolur`}/><meta property="og:description" content={description}/><meta property="og:type" content="website"/><meta property="og:url" content={url.toString()}/><title>{title} | Phalgun Lolur</title><script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@type':'Person',name:'Phalgun Lolur',honorificSuffix:'PhD',url:'https://phalgunlolur.github.io',description:'Scientific research, technology leadership and industrial innovation'})}/></head><body><header><nav aria-label="Main navigation"><a class="brand" href="/">Phalgun Lolur</a><div class="links">{links.map(([href,label])=><a href={href} aria-current={Astro.url.pathname===href?'page':undefined}>{label}</a>)}</div></nav></header><main><slot/></main><footer><div><span>© {new Date().getFullYear()} Phalgun Lolur</span><span>Independent professional website · Views expressed are personal.</span></div></footer></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#f7f7f3" />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={`${title} | Phalgun Lolur`} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <title>{title} | Phalgun Lolur</title>
+    <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@type': 'Person', name: profile.name, honorificSuffix: 'PhD', url: 'https://phalgunlolur.github.io', sameAs: [profile.linkedin, profile.scholar, profile.github], knowsAbout: ['Computational chemistry', 'Materials science', 'Quantum computing', 'Scientific Intelligence'] })} />
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="site-header">
+      <nav class="nav wrap" aria-label="Primary navigation">
+        <a class="brand" href="/">Phalgun Lolur<span class="brand-dot">.</span></a>
+        <div class="nav-links">
+          {nav.map(([href, label]) => <a href={href} aria-current={Astro.url.pathname === href ? 'page' : undefined}>{label}</a>)}
+        </div>
+      </nav>
+    </header>
+    <main id="content"><slot /></main>
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <div><strong>Phalgun Lolur</strong><p>Research · Innovation · Industrial impact</p></div>
+        <div class="footer-links"><a href={profile.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href={profile.scholar} target="_blank" rel="noopener noreferrer">Google Scholar ↗</a><a href={profile.github} target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+      </div>
+      <div class="wrap legal">© {new Date().getFullYear()} Phalgun Lolur. Independent professional website. Views are personal.</div>
+    </footer>
+  </body>
+</html>
