@@ -1,12 +1,5 @@
 ---
 import Base from '../layouts/Base.astro';
-import { papers, links } from '../data/records.js';
+import {papers,scholar} from '../data/records.js';
 ---
-<Base title="Research and publications">
-  <div class="wrap">
-    <section class="page-intro"><div class="eyebrow">Research & publications</div><h1>Research across computational chemistry, materials and advanced computing.</h1><p class="lead">My work began with molecular theory and has since expanded into materials modelling, quantum algorithms and the assessment of emerging computing methods.</p><p>For the complete bibliography, including earlier work, see my <a class="text-link" href={links.scholar} target="_blank" rel="noopener noreferrer">Google Scholar profile, sorted by publication date ↗</a>.</p></section>
-    <section class="section"><div class="notice"><strong>Selected recent publications and preprints.</strong><p>These entries were drawn from a 2026 working research portfolio. Final titles, author lists, DOIs and publication status should be checked before using them as formal citations.</p></div>
-      {papers.map((p) => <article class="list-item"><div class="tag">{p.year} · {p.venue} · {p.status}</div><h3>{p.title}</h3>{p.url && <a class="text-link" href={p.url} target="_blank" rel="noopener noreferrer">Public record ↗</a>}</article>)}
-    </section>
-  </div>
-</Base>
+<Base title="Research & Publications"><div class="page-head"><div class="eyebrow">Research</div><h1>Research &amp; publications</h1><p class="lead">My research spans computational chemistry, materials science, quantum simulation and scientific computing. The selection below focuses on recent work; my full publication record is available on <a href={scholar}>Google Scholar</a>.</p></div><section class="section"><h2>Selected recent research</h2>{papers.map(([title,summary])=><article class="list-item"><h3>{title}</h3><p>{summary}</p></article>)}<p><a class="button" href={scholar}>Google Scholar</a></p></section></Base>

@@ -1,12 +1,4 @@
 ---
 import Base from '../layouts/Base.astro';
-import { media } from '../data/records.js';
 ---
-<Base title="Talks and media">
-  <div class="wrap">
-    <section class="page-intro"><div class="eyebrow">Talks & media</div><h1>Conversations about science and technology.</h1><p class="lead">I contribute to conferences, panels, interviews and public discussions on scientific computing, materials, AI and quantum technologies, particularly where research meets industrial application.</p></section>
-    <section class="section"><div class="notice"><strong>Archive in progress.</strong><p>The initial entries below will be updated with confirmed dates, event programmes and public links. Photographs from speaking engagements can be added as the archive develops.</p></div>
-      {media.map((m) => <article class="list-item"><div class="tag">{m.kind} · {m.venue}</div><h3>{m.title}</h3><p>{m.date}</p></article>)}
-    </section>
-  </div>
-</Base>
+<Base title="Talks & Writing"><div class="page-head"><div class="eyebrow">Public engagement</div><h1>Talks &amp; writing</h1><p class="lead">Invited scientific presentations, industry discussions and writing on quantum computing, materials research and emerging technology.</p></div><section class="section"><h2>Selected talks</h2><article class="list-item"><h3>MRS Fall Meeting 2026</h3><p class="muted">Invited talk · Boston · 2026</p><p>Invited contribution to a quantum computing session at the Materials Research Society Fall Meeting.</p></article><article class="list-item"><h3>Q2B Chicago 2026</h3><p class="muted">Industrial use-case presentation · Chicago · 2026</p><p>Quantum-centric wavefunction embedding for corrosion modelling on near-term quantum hardware, discussed in the context of industrial scientific workflows.</p></article><article class="list-item"><h3>IEEE Quantum</h3><p class="muted">Invited presentation</p><p>Responsible quantum computing, quantum advantage, metrics and standards.</p></article></section><section class="section"><h2>Writing and commentary</h2><p>I write about the scientific opportunities and practical constraints of emerging computing technologies, including quantum applications, benchmarking, resource estimation and the economics of industrial workloads.</p><p>Selected articles and interviews will be linked here as their public references are consolidated.</p></section></Base>
