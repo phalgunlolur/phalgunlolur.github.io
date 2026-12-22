@@ -1,12 +1,12 @@
 ---
 import Base from '../layouts/Base.astro';
-import { engagements } from '../data/content.js';
+import { media } from '../data/records.js';
 ---
 <Base title="Talks and media">
   <div class="wrap">
-    <section class="page-intro"><div class="eyebrow">Talks & media</div><h1>Research conversations beyond the laboratory.</h1><p class="lead">I contribute to conferences, panels, interviews and industry discussions on scientific computing, quantum technologies, materials and the future of R&D.</p></section>
-    <section class="section"><div class="notice"><strong>Selected engagements.</strong><p class="small">This is an initial archive rather than a complete calendar. Exact dates, event programmes and public links will be added as they are verified. Photographs from speaking engagements can be added here later.</p></div>
-      {engagements.map((item) => <article class="list-item"><div class="tag">{item.kind} · {item.context}</div><h3>{item.title}</h3><p class="small">{item.date}</p>{item.url && <a class="text-link" href={item.url} target="_blank" rel="noopener noreferrer">View engagement ↗</a>}</article>)}
+    <section class="page-intro"><div class="eyebrow">Talks & media</div><h1>Conversations about science and technology.</h1><p class="lead">I contribute to conferences, panels, interviews and public discussions on scientific computing, materials, AI and quantum technologies, particularly where research meets industrial application.</p></section>
+    <section class="section"><div class="notice"><strong>Archive in progress.</strong><p>The initial entries below will be updated with confirmed dates, event programmes and public links. Photographs from speaking engagements can be added as the archive develops.</p></div>
+      {media.map((m) => <article class="list-item"><div class="tag">{m.kind} · {m.venue}</div><h3>{m.title}</h3><p>{m.date}</p></article>)}
     </section>
   </div>
 </Base>

@@ -1,12 +1,12 @@
 ---
 import Base from '../layouts/Base.astro';
-import { publications, profile } from '../data/content.js';
+import { papers, links } from '../data/records.js';
 ---
-<Base title="Publications">
+<Base title="Research and publications">
   <div class="wrap">
-    <section class="page-intro"><div class="eyebrow">Publications</div><h1>Selected research and scholarly work.</h1><p class="lead">Recent work spans quantum chemistry, materials discovery, molecular simulation and the practical assessment of advanced computing technologies.</p><p>For the complete evolving publication record, see <a class="text-link" href={profile.scholar} target="_blank" rel="noopener noreferrer">Google Scholar ↗</a>.</p></section>
-    <section class="section"><div class="notice"><strong>Bibliographic review in progress.</strong><p class="small">The titles and venues below are drawn from my research record. DOI links, author lists and final publication details are being checked. Some 2026 entries were recorded as accepted or as preprints; their final publication status should be confirmed before formal citation.</p></div>
-      {publications.map((item) => <article class="list-item"><div class="tag">{item.year} · {item.type} · {item.venue}</div><h3>{item.title}</h3><p>{item.note}</p>{item.url && <a class="text-link" href={item.url} target="_blank" rel="noopener noreferrer">View public record ↗</a>}</article>)}
+    <section class="page-intro"><div class="eyebrow">Research & publications</div><h1>Research across computational chemistry, materials and advanced computing.</h1><p class="lead">My work began with molecular theory and has since expanded into materials modelling, quantum algorithms and the assessment of emerging computing methods.</p><p>For the complete bibliography, including earlier work, see my <a class="text-link" href={links.scholar} target="_blank" rel="noopener noreferrer">Google Scholar profile, sorted by publication date ↗</a>.</p></section>
+    <section class="section"><div class="notice"><strong>Selected recent publications and preprints.</strong><p>These entries were drawn from a 2026 working research portfolio. Final titles, author lists, DOIs and publication status should be checked before using them as formal citations.</p></div>
+      {papers.map((p) => <article class="list-item"><div class="tag">{p.year} · {p.venue} · {p.status}</div><h3>{p.title}</h3>{p.url && <a class="text-link" href={p.url} target="_blank" rel="noopener noreferrer">Public record ↗</a>}</article>)}
     </section>
   </div>
 </Base>

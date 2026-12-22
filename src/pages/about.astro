@@ -1,17 +1,50 @@
 ---
 import Base from '../layouts/Base.astro';
 ---
-<Base title="About and career">
+<Base title="About">
   <div class="wrap">
-    <section class="page-intro"><div class="eyebrow">About</div><h1>Research, leadership and the journey towards industrial impact.</h1><p class="lead">I trained as a computational chemist, worked on frontier research in academia and national technology programmes, and now lead scientific research and capability development in industry.</p></section>
-    <section class="section"><div class="prose"><h2>The thread through my career</h2><p>I have always been drawn to understanding how complex systems work. My early research used high-accuracy computational methods to study molecular behaviour. Over time, that interest expanded into materials, quantum computing and the challenge of making advanced scientific methods useful beyond the laboratory.</p><p>Today I focus on the choices that determine whether research becomes a meaningful capability: selecting appropriate methods, testing claims against evidence, bringing together people with different expertise, and connecting technical progress to the decisions organisations need to make.</p></div></section>
-    <section class="section"><div class="eyebrow">Experience</div><h2>Professional journey</h2>
-      <div class="timeline-item"><div class="tag">2024–present</div><div><h3>Capgemini · Scientific and technology leadership</h3><p>Head of Quantum Research & Innovation, alongside Global Capability Lead for Materials Science since 2026. I help shape scientific strategy, research partnerships, capability development and the translation of advanced methods into industrial R&D applications.</p></div></div>
-      <div class="timeline-item"><div class="tag">2022–2024</div><div><h3>UK National Quantum Computing Centre · Senior Quantum Applications Engineer</h3><p>Joined during the centre's formative period, supporting application development, benchmarking and collaboration with industry, universities and technology providers. My work connected the capabilities of quantum hardware to realistic scientific and industrial use cases.</p></div></div>
-      <div class="timeline-item"><div class="tag">2019–2022</div><div><h3>Chalmers University of Technology · Postdoctoral Researcher</h3><p>Worked within the European Quantum Flagship's OpenSuperQ programme, developing and benchmarking quantum algorithms for chemistry and collaborating with superconducting quantum hardware researchers.</p></div></div>
-      <div class="timeline-item"><div class="tag">2016–2019</div><div><h3>Massachusetts Institute of Technology · Postdoctoral Associate</h3><p>Worked in computational chemistry and materials research, including molecular property prediction, pharmaceutical process questions and research connected with advanced manufacturing.</p></div></div>
-      <div class="timeline-item"><div class="tag">2010–2015</div><div><h3>Missouri University of Science and Technology · Graduate research</h3><p>Completed a PhD in computational chemistry and an MS in chemical engineering, studying molecular potential energy surfaces, spectroscopy and electronic structure methods.</p></div></div>
+    <section class="page-intro">
+      <div class="eyebrow">About</div>
+      <h1>Research, technology and the people who make progress possible.</h1>
+      <p class="lead">My career began in computational chemistry and has taken me through academic research, national technology programmes and industrial R&D. Today I spend much of my time deciding which scientific opportunities to pursue, bringing people together and developing capabilities that can be used beyond a single project.</p>
+      <div class="anchor-links" aria-label="About sections">
+        <a href="#leadership">Leadership & industrial work</a>
+        <a href="#science">Scientific background</a>
+        <a href="#story">How I Got Here</a>
+      </div>
     </section>
-    <section class="section"><div class="two-col"><div><div class="eyebrow">How I lead</div><h2>Scientific standards and collective achievement</h2></div><div><p>My contribution increasingly lies in setting direction, asking the difficult questions and creating the conditions for specialist teams to do excellent work. I value rigorous comparisons, credible validation, external collaboration and the willingness to change course when evidence demands it.</p><p>I am particularly interested in the combination of scientific expertise, advanced simulation, AI and experimentation that can improve industrial R&D at scale.</p></div></div></section>
+
+    <section class="section" id="leadership">
+      <div class="cols-2">
+        <div><div class="eyebrow">Leadership & industrial work</div><h2>Making choices about research, people and technology</h2></div>
+        <div class="prose">
+          <p>At Capgemini, I serve as Head of Quantum Research & Innovation and Global Capability Lead for Materials Science within Engineering Science. The roles involve setting scientific direction, developing partnerships and specialist capability, evaluating technologies and working with business teams on credible industrial applications.</p>
+          <p>Research leadership requires more than enthusiasm for new methods. Some approaches are too immature, some are poorly matched to the question and others need better experimental evidence before they can be trusted. I want teams to be ambitious, but equally comfortable challenging an attractive result when the science doesn't support it.</p>
+          <p>I am particularly interested in how organisations combine AI with mechanistic models, experimental work and human expertise. That interest runs through my work on Scientific Intelligence and materials science, without being limited to any single technology.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="science">
+      <div class="section-head"><div class="eyebrow">Scientific background</div><h2>From molecular theory to industrial research</h2><p>My technical background covers electronic structure, molecular modelling, materials science, scientific computing and quantum algorithms.</p></div>
+      <div class="timeline"><div class="tag">2010–2015</div><div><h3>Missouri University of Science and Technology</h3><p>PhD in computational chemistry and MS in chemical engineering. My research covered molecular potential energy surfaces, spectroscopy and electronic structure.</p></div></div>
+      <div class="timeline"><div class="tag">2016–2019</div><div><h3>Massachusetts Institute of Technology</h3><p>Postdoctoral work in computational chemistry and materials, including property prediction, pharmaceutical process questions and advanced manufacturing research.</p></div></div>
+      <div class="timeline"><div class="tag">2019–2022</div><div><h3>Chalmers University of Technology</h3><p>Research on quantum algorithms for chemistry within the European Quantum Flagship's OpenSuperQ programme, working alongside superconducting quantum hardware researchers.</p></div></div>
+      <div class="timeline"><div class="tag">2022–2024</div><div><h3>UK National Quantum Computing Centre</h3><p>Senior Quantum Applications Engineer during the centre's formative period, working on benchmarking, applied research and collaboration with academic and industrial partners.</p></div></div>
+      <div class="timeline"><div class="tag">2024–present</div><div><h3>Capgemini</h3><p>Scientific and technology leadership across research and innovation, with global Materials Science capability leadership added in 2026.</p></div></div>
+      <p><a class="text-link" href="/publications/">Research and publications →</a></p>
+    </section>
+
+    <section class="section" id="story">
+      <div class="cols-2">
+        <div><div class="eyebrow">How I Got Here</div><h2>Curiosity came first</h2></div>
+        <div class="prose">
+          <p>As a child, I read a great deal and wanted to understand how things worked. I admired people who could explain the natural world, discover something new or repair something that had stopped working. I didn't yet know much about the everyday life of a scientist.</p>
+          <p>Chemical engineering appealed to me because it brought mathematics, physics and chemistry together. Later, working with computational models made me curious about the physics and chemistry underneath the numbers. That curiosity drew me into theoretical chemistry and, eventually, quantum computing and materials research.</p>
+          <p>When friends ask what I do, I often start with an ordinary problem. Imagine trying to develop a longer-lasting material or understand why a component is corroding. You could test many possibilities in the laboratory, but experiments take time and money. Scientific models help explain what might happen, while AI can help researchers find patterns and decide what deserves attention. Neither removes the need for experiments or experienced people who can recognise when a prediction is misleading.</p>
+          <p>Over the years, my work has moved from carrying out individual calculations to helping teams choose and combine these methods. I still enjoy the science itself, and I find the prospect of making it useful to more people just as interesting.</p>
+        </div>
+      </div>
+    </section>
   </div>
 </Base>
